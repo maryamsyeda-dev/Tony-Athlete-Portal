@@ -1,0 +1,11 @@
+{
+  "env": {
+    "PRISMA_ENGINES_CHECKSUM_IGNORE_MISSING": "1"
+  },
+  "crons": [
+    {
+      "path": "/api/cron/shopify-sync?days=3",
+      "schedule": "0 * * * *"
+    }
+  ]
+}
